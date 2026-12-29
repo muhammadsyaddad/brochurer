@@ -1,0 +1,5 @@
+# Only the PDF goes to GitHub. Everything else stays on this computer.
+/*
+!/.gitignore
+!/README.md
+!/RAMUS-brochure.pdf
